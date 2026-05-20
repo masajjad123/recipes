@@ -5,4 +5,4 @@
 * salt
 
 ## Instructions
-
+Remove the stone from avocado
